@@ -1,0 +1,63 @@
+name: pro_portal_mobile
+description: "A new Flutter project."
+
+
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  firebase_core:
+  firebase_functions:  
+  cloud_firestore: 
+  firebase_storage:
+  firebase_auth: 
+  
+  flutter_riverpod:
+  freezed:
+
+  riverpod_annotation:   
+  freezed_annotation: 
+
+  go_router: 
+
+  json_serializable: 
+
+  flutter_svg: 
+
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  riverpod_generator:
+  build_runner: 
+
+  
+  
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/core/
+    - assets/feature/
+    - assets/
+  
+  fonts:
+    - family: Boldonse
+      fonts:
+        - asset: assets/fonts/Boldonse-Regular.ttf

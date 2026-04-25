@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16635251794",
+    "project_id": "pro-portal-mobile",
+    "storage_bucket": "pro-portal-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16635251794:android:ca8897696d9424e06d638b",
+        "android_client_info": {
+          "package_name": "com.example.pro_portal_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdlw1C6-BsUy13dD8BuWarOE78QVEOVZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
