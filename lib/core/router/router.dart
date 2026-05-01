@@ -25,7 +25,9 @@ List<ScreenInfo> get _signedInScreens => [
 // サインイン後の画面追加時に追加する
 List<ScreenInfo> get _signinScreens => [SignInScreen()];
 
+// ==========================================================================
 // 画面追加時にいじらない
+// ==========================================================================
 final List<StatefulShellBranch> _signedInBranches = _signedInScreens
     .map((e) => e.branch)
     .toList();
